@@ -58,7 +58,7 @@ The inherited engineering baseline and agent-work governance remain available wh
 - The canonical public Agent Skills catalog is at [.agents/skills/README.md](.agents/skills/README.md).
 - Repository-specific agent guidance is in [AGENTS.md](AGENTS.md).
 - The inherited Pending Work recovery contract is documented in [docs/architecture/pending-work-recovery.md](docs/architecture/pending-work-recovery.md); it describes repository engineering workflow, not a pharmaceutical inspection capability.
-- The Gateway operation-routing contract is documented in [docs/gateway-operation-routing.md](docs/gateway-operation-routing.md). The central Gateway uses an Issue Inbox; the authenticated GitHub integration can create and read Issues for request transport, so no dedicated Gateway tool is required.
+- The Gateway operation-routing contract is documented in [docs/gateway-operation-routing.md](docs/gateway-operation-routing.md). The central Gateway uses an Issue Inbox; the authenticated GitHub integration can create and read Issues for request transport, so the absence of a dedicated Gateway tool is not a tooling blocker.
 - The original template README and positioning are preserved at [docs/bootstrap-template-reference.md](docs/bootstrap-template-reference.md) and [docs/bootstrap-template-positioning.md](docs/bootstrap-template-positioning.md).
 
 ## Public-data discipline
