@@ -47,7 +47,7 @@ This makes recovery independent of an individual agent's memory. A replacement a
 
 ## Product scope
 
-See [project positioning and repository metadata](project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+See [project positioning and repository metadata](bootstrap-template-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
 
 The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
 
